@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-pwgen
 - **Description:** pwgen(1)-compatible random password generator
 - **Implementation:** Rust crate — 2 source file(s), ~233 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: scaffold SigmaOS-pwgen component (2026-12-09)
-- **Working tree:** 8 uncommitted change(s)
+- **Last commit:** Implement pwgen(1)-compatible random password generator (2026-12-09)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
