@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-pwgen"
 tier = 2
-stability = "scaffold"
+stability = "implemented"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "pwgen(1)-compatible random password generator"
