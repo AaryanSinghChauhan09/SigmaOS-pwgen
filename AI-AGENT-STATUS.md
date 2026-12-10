@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~233 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: fix AGENTS.md component notes (was pkg-config boilerplate) (2026-12-09)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore: regenerate agent status (2026-12-09)
+- **Working tree:** clean
 
 ## Connection status
 
