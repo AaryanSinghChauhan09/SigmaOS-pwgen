@@ -24,3 +24,7 @@ cargo fmt --check
   std) with pwgen's core flags — `-s` no vowels, `-0` no digits,
   `-A` no ambiguous chars, `-y` symbols, `-B` ambiguous allowed,
   `-N` count, `-1` single, `--no-sequence`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-pwgen-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
