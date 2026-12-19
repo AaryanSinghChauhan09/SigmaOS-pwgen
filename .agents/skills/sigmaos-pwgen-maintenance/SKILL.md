@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pwgen-maintenance
-description: Maintain SigmaOS-pwgen (system): pwgen(1)-compatible random password generator
+description: "Maintain SigmaOS-pwgen (system): pwgen(1)-compatible random password generator"
 ---
 
 # SigmaOS-pwgen Maintenance & Parity Skill
