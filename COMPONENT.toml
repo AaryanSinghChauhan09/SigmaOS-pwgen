@@ -8,7 +8,7 @@ description = "pwgen(1)-compatible random password generator"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["pwgen", "sigmaos-pwgen"]
 depends_on = []
 
 [maturity]
