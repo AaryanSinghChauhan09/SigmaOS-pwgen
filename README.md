@@ -6,7 +6,7 @@ pwgen(1)-compatible random password generator
 - **Engine:** pwgen
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** component
+- **Provides:** `pwgen`, `sigmaos-pwgen`
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 multi-repository component ecosystem.
