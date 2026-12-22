@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  component
+- Provides:  `pwgen`, `sigmaos-pwgen`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
