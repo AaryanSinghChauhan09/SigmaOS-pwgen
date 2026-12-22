@@ -6,7 +6,7 @@ pwgen(1)-compatible random password generator
 
 SigmaOS-pwgen is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** implemented
 
-**Provides:** `component`
+**Provides:** `pwgen`, `sigmaos-pwgen`
 
 **Depends on:** (none)
 
