@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: pwgen(1)-compatible random password generator
- pwgen(1)-compatible random password generator
+ SigmaOS component: pwgen(1)-compatible random password generator
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
