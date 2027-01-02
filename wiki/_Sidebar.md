@@ -1,6 +1,7 @@
 ## SigmaOS-pwgen
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-pwgen — Development Plan
 - [pwgen_Wiki](pwgen_Wiki.md) — SigmaOS-pwgen Component Wiki
 
 ## Fleet
