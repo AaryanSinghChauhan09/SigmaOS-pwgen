@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-pwgen — pwgen(1)-compatible CLI.
 
 use sigmaos_pwgen_lib::{generate_many, ComponentError, PwgenOptions};
